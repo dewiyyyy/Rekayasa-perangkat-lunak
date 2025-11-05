@@ -1,12 +1,12 @@
 //Inisialisasi Firebase (compat)
 const firebaseConfig = {
-  apiKey: "AIzaSyCQu5PGOsDc2IX_U138yYJ6V4z3pQiHUWE",
-  authDomain: "project-root-e831b.firebaseapp.com",
-  projectId: "project-root-e831b",
-  storageBucket: "project-root-e831b.firebasestorage.app",
-  messagingSenderId: "459837834907",
-  appId: "1:459837834907:web:71cb814e0a9a4a43dca83e",
-  measurementId: "G-H7ZFZSNZVV"
+  apiKey: "AIzaSyDZLRrSVeO0vs5jT6A9_fnxCXKnklAvXr4",
+  authDomain: "input-nilai-mahasiswa-72c00.firebaseapp.com",
+  projectId: "input-nilai-mahasiswa-72c00",
+  storageBucket: "input-nilai-mahasiswa-72c00.firebasestorage.app",
+  messagingSenderId: "356489499885",
+  appId: "1:356489499885:web:42b512f1bcd28f361228e4",
+  measurementId: "G-7PJD5DN4ZX"
 };
 
 if (!window.firebase.apps || window.firebase.apps.length === 0) {
